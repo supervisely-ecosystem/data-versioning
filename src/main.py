@@ -5,9 +5,11 @@ from supervisely.tiny_timer import TinyTimer
 
 import diff_task
 import globals as g
+from legacy_snapshot import use_restricted_snapshot_readers
 
 
 def main():
+    use_restricted_snapshot_readers()
     project_info = g.api.project.get_info_by_id(g.PROJECT_ID)
     if g.action == g.ActionType.DIFF:
         compare_versions(project_info)
