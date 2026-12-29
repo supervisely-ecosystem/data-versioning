@@ -9,6 +9,9 @@ on:
 env:
   BUILD_TEST_IMAGE_ON_RELEASE: "true"
 
+permissions:
+  contents: read
+
 jobs:
   Check-Dev-Requirements:
     runs-on: ubuntu-latest
